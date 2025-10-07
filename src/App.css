@@ -1,0 +1,105 @@
+.casino-app {
+  font-family: 'Luckiest Guy', cursive, Arial, sans-serif;
+}
+
+/* Wheel of Fortune styles */
+.wheel-container {
+  position: relative;
+  width: 320px;
+  height: 320px;
+  margin: 2rem auto 1rem auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.wheel {
+  position: relative;
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  background: repeating-conic-gradient(#ffd700 0% 12.5%, #ff69b4 12.5% 25%);
+  box-shadow: 0 0 32px #ffd70088, 0 0 0 8px #ff69b488, 0 2px 24px #000a;
+  overflow: hidden;
+}
+.wheel-segment {
+  position: absolute;
+  width: 50%;
+  height: 50%;
+  left: 50%;
+  top: 50%;
+  transform-origin: 0% 0%;
+  background: transparent;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+}
+.wheel-label-inner {
+  position: absolute;
+  left: 100%;
+  top: 0;
+  width: 80px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform-origin: 0 100%;
+}
+.wheel-label-text {
+  display: inline-block;
+  width: 80px;
+  text-align: center;
+  font-size: 1.15rem;
+  color: #fff;
+  text-shadow: 2px 2px 8px #222, 0 0 6px #ffd700;
+  font-weight: bold;
+  pointer-events: none;
+  user-select: none;
+  line-height: 1.1;
+  white-space: pre-line;
+  overflow-wrap: break-word;
+}
+.wheel-pointer {
+  position: absolute;
+  top: -18px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 2.6rem;
+  color: #ff1744;
+  text-shadow: 0 0 8px #ffd700, 0 0 4px #fff;
+  z-index: 2;
+}
+
+.casino-btn {
+  background: #ffd700;
+  color: #181818;
+  border: none;
+  border-radius: 999px;
+  padding: 0.7em 2em;
+  font-size: 1.2rem;
+  font-family: inherit;
+  font-weight: bold;
+  margin: 0.5em 0;
+  box-shadow: 0 2px 8px #000a;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+}
+.casino-btn:hover {
+  background: #ff69b4;
+  color: #fff;
+  box-shadow: 0 0 16px #ffd700, 0 0 8px #ff69b4;
+}
+
+.slot-machine, .wheel-of-fortune, .dice-guess, .quiz-game {
+  background: #222c;
+  border-radius: 20px;
+  padding: 2rem 1rem;
+  box-shadow: 0 2px 16px #000a;
+  margin: 0 auto;
+  max-width: 500px;
+}
+
+h2 {
+  color: #ffd700;
+  text-shadow: 2px 2px 8px #ff69b4, 0 0 10px #ffd700;
+  margin-bottom: 1rem;
+}
